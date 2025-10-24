@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment 11</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+
+     <!-- Navbar -->
+
+  <header class="header">
+    <div class="logo">
+         <img src="data:image/webp;base64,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" alt="logo">
+      <p class="para">EVENT</p>
+    </div>
+
+    <nav class="navbar">
+      <a href="#">About</a>
+      <a href="#">FAQ</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+
+   <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Event<br>Registration<br>Hackathon</h1>
+      <p>Sign up to our event and celebrate the art of technology with us.</p>
+        <button class="btn">Registration Now</button>
+    </div>
+
+    <img src="https://tse2.mm.bing.net/th/id/OIP.sqp1ysxOSfm8IFf724QxLgHaIe?cb=12&pid=ImgDet&w=179&h=205&c=7&dpr=1.5&o=7&rm=3" alt="Announcement">
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about">
+    <h2>About Event</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+
+    <div class="event-date">
+      <div class="icon">23</div>
+      <div>
+        <p>April 23, 2024</p>
+        <small>10:00 AM - 9:00 PM</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- DETAILS -->
+  <section class="details">
+    <h2>Event Details</h2>
+
+    <div class="detail-box">
+      <div class="detail-icon"><i class="fa-solid fa-calendar-days"></i></div>
+      <div class="detail-text">
+        <h4>Schedule</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </div>
+    </div>
+
+    <div class="detail-box">
+      <div class="detail-icon"><i class="fa-solid fa-bullhorn"></i></div>
+      <div class="detail-text">
+        <h4>Speakers</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </div>
+    </div>
+
+    <div class="detail-box">
+      <div class="detail-icon"><i class="fa-solid fa-shop"></i></div>
+      <div class="detail-text">
+        <h4>Workshops</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </div>
+    </div>
+
+    <div class="detail-box">
+      <div class="detail-icon"><i class="fa-solid fa-trophy"></i></div>
+      <div class="detail-text">
+        <h4>Prizes</h4>
+        <p>Lorem ipsum dolor sit amet.</p>
+      </div>
+    </div>
+  </section>
+
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html>
